@@ -1,13 +1,13 @@
 {% set name = "junifer" %}
-{% set version = "0.0.7" %}
+{% set version = "0.0.9" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/junifer-{{ version }}.tar.gz
-  sha256: a609d62e17a2efda0f713794bd07138286b7de58851e77456b48b062750e0d27
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/junifer-{{ version }}.tar.gz
+  sha256: f2c5ec6f48084337dc98b0690039c9282e08817c96af9bb5077ec0e4b70f3140
 
 build:
   noarch: python
